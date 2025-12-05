@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Inmate List - PJMIS</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <div class="page">
+    <a class="back" href="../dashboard.html">← Back to Dashboard</a>
+    <h1>Inmate Information</h1>
+
+    <section class="form-card">
+      <div style="display:flex;gap:12px;align-items:center">
+        <input type="text" placeholder="Search by name or ID" style="flex:1;padding:8px;border:1px solid #e5e7eb;border-radius:6px">
+        <a class="btn" href="add.html">Add New Inmate</a>
+      </div>
+    </section>
+
+    <section style="margin-top:14px">
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th><th>Name</th><th>Age</th><th>Case</th><th>Cell</th><th>Status</th><th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>001</td>
+            <td>Juan Dela Cruz</td>
+            <td>35</td>
+            <td>Robbery</td>
+            <td>Cell A-12</td>
+            <td>Detained</td>
+            <td><a href="profile.html">View</a></td>
+          </tr>
+          <tr>
+            <td>002</td>
+            <td>Maria Santos</td>
+            <td>29</td>
+            <td>Fraud</td>
+            <td>Cell B-04</td>
+            <td>Detained</td>
+            <td><a href="profile.html">View</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </div>
+</body>
+</html>

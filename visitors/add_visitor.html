@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Add Visitor - PJMIS</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <div class="page">
+    <a class="back" href="logbook.html">← Back to Logbook</a>
+    <h1>Add Visitor Entry</h1>
+
+    <form class="form-card">
+      <div class="form-row">
+        <div class="col">
+          <label>Visitor Name
+            <input type="text" placeholder="Full name">
+          </label>
+        </div>
+        <div class="col">
+          <label>ID Presented
+            <input type="text" placeholder="ID type/number">
+          </label>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="col">
+          <label>Inmate to Visit
+            <select>
+              <option>Juan Dela Cruz (001)</option>
+              <option>Maria Santos (002)</option>
+            </select>
+          </label>
+        </div>
+        <div class="col">
+          <label>Date & Time In
+            <input type="date">
+          </label>
+        </div>
+      </div>
+
+      <label>Remarks
+        <textarea placeholder="Notes (approved, pending, etc.)"></textarea>
+      </label>
+
+      <div class="actions">
+        <a class="btn" href="logbook.html">Save (demo)</a>
+        <a class="btn secondary" href="logbook.html">Cancel</a>
+      </div>
+    </form>
+  </div>
+</body>
+</html>

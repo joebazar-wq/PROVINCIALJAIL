@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Visitor Scheduling - PJMIS</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <div class="page">
+    <a class="back" href="../dashboard.html">← Back to Dashboard</a>
+    <h1>Visitor Scheduling</h1>
+
+    <form class="form-card">
+      <div class="form-row">
+        <div class="col">
+          <label>Visitor Name
+            <input type="text" placeholder="Full name">
+          </label>
+        </div>
+        <div class="col">
+          <label>Relation to Inmate
+            <select>
+              <option>Family</option>
+              <option>Friend</option>
+              <option>Lawyer</option>
+              <option>Other</option>
+            </select>
+          </label>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="col">
+          <label>Inmate to Visit
+            <select>
+              <option>Juan Dela Cruz (ID 001)</option>
+              <option>Maria Santos (ID 002)</option>
+            </select>
+          </label>
+        </div>
+        <div class="col">
+          <label>Date
+            <input type="date">
+          </label>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="col">
+          <label>Time Slot
+            <select>
+              <option>09:00 - 10:00</option>
+              <option>10:30 - 11:30</option>
+              <option>13:00 - 14:00</option>
+            </select>
+          </label>
+        </div>
+        <div class="col">
+          <label>Purpose
+            <input type="text" placeholder="e.g., Family visit">
+          </label>
+        </div>
+      </div>
+
+      <div class="actions">
+        <a class="btn" href="schedule.html">Save (demo)</a>
+        <a class="btn secondary" href="../dashboard.html">Cancel</a>
+      </div>
+    </form>
+  </div>
+</body>
+</html>

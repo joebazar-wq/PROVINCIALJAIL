@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Inmate Profile - PJMIS</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <div class="page">
+    <a class="back" href="list.html">← Back to Inmate List</a>
+    <h1>Inmate Profile</h1>
+
+    <div style="display:flex;gap:18px;margin-top:12px;flex-wrap:wrap">
+      <div style="width:260px">
+        <div class="form-card" style="text-align:center">
+          <img src="../img/mugshot.png" alt="mugshot" style="width:180px;height:180px;object-fit:cover;border-radius:6px;margin-bottom:12px">
+          <h3>Juan Dela Cruz</h3>
+          <p class="muted">Inmate ID: 001</p>
+          <p class="muted">Status: Detained</p>
+        </div>
+      </div>
+
+      <div style="flex:1">
+        <div class="form-card">
+          <h3>Personal Details</h3>
+          <div style="display:flex;gap:12px;margin-top:8px">
+            <div style="flex:1">
+              <p><strong>Age:</strong> 35</p>
+              <p><strong>DOB:</strong> 1989-04-15</p>
+              <p><strong>Address:</strong> Barangay X, City Y</p>
+            </div>
+            <div style="flex:1">
+              <p><strong>Emergency Contact:</strong> Pedro (0917-xxx)</p>
+              <p><strong>Cell/Ward:</strong> A-12</p>
+            </div>
+          </div>
+
+          <h3 style="margin-top:12px">Case & Sentence</h3>
+          <p><strong>Case:</strong> Robbery</p>
+          <p><strong>Sentence:</strong> 6 years</p>
+
+          <h3 style="margin-top:12px">Behavior Summary</h3>
+          <p>Generally compliant. 1 minor incident (2025-08-10) — counseling given.</p>
+
+          <div class="actions" style="margin-top:12px">
+            <a class="btn" href="add.html">Edit</a>
+            <a class="btn secondary" href="../dashboard.html">Back to Dashboard</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

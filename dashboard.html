@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Dashboard - PJMIS</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <img src="img/avatar.png" alt="avatar" class="avatar">
+      <h3>PJMIS</h3>
+      <p class="muted">Provincial Jail</p>
+    </div>
+
+    <nav class="side-nav">
+      <ul>
+        <li><a href="inmates/list.html">Inmate Information</a></li>
+        <li><a href="visitors/schedule.html">Visitor Scheduling</a></li>
+        <li><a href="visitors/logbook.html">Visitor Logbook</a></li>
+        <li><a href="rehab/programs.html">Rehab Programs</a></li>
+        <li><a href="rehab/attendance.html">Attendance</a></li>
+        <li><a href="rehab/behavior.html">Behavior Records</a></li>
+      </ul>
+    </nav>
+
+    <div class="sidebar-footer">
+      <a class="nav-logout" href="index.html">Logout</a>
+    </div>
+  </aside>
+
+  <main class="content">
+    <header class="content-header">
+      <h1>Dashboard</h1>
+      <p class="muted">Quick overview — static prototype values</p>
+    </header>
+
+    <section class="cards">
+      <div class="card">
+        <h3>Total Inmates</h3>
+        <p class="big">120</p>
+      </div>
+      <div class="card">
+        <h3>Today Visits</h3>
+        <p class="big">8</p>
+      </div>
+      <div class="card">
+        <h3>Active Programs</h3>
+        <p class="big">3</p>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Recent Activity</h2>
+      <table class="table">
+        <thead>
+          <tr><th>Time</th><th>Activity</th><th>Module</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>08:30</td><td>Visitor approved (Ana M.)</td><td>Visitors</td></tr>
+          <tr><td>09:00</td><td>Inmate added (ID 105)</td><td>Inmate</td></tr>
+          <tr><td>10:00</td><td>Program attendance updated</td><td>Rehab</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+</body>
+</html>
